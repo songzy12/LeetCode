@@ -1,32 +1,29 @@
-class Solution(object):
-    def readBinaryWatch(self, num):
-        """
-        :type num: int
-        :rtype: List[str]
-        """
-        states = self.getPossibleStates(num, 4 + 6)
-        res = []
-        for state in states:
-            res += self.convert(state)
-        return res
-        
-    def getPossibleStates(self, num, width):
-        if num > width:
-            return []
-        if num == width:
-            return ['1' * width]
-        if num == 0:
-            return ['0' * width]
-        return ['0' + i for i in self.getPossibleStates(num, width - 1)] + \
-               ['1' + i for i in self.getPossibleStates(num - 1, width - 1)]
-    
-    def convert(self, binary):
-        h, m = int(binary[:4], 2), int(binary[4:], 2)
-        if h > 11 or m > 59:
-            return []
-        return [str(h)+':'+('0' if m < 10 else '')+str(m)]
-        
-num = 1
-print Solution().readBinaryWatch(num)
+# https://leetcode.com/problems/binary-watch/description/
 
-# first thought: need a generator for all possible states
+
+class Solution:
+
+    def __init__(self):
+        self.memo = {}
+
+        for hour in range(0, 12):
+            for minute in range(0, 60):
+                turnedOn = self.getTurnedOn(hour, minute)
+                timeRead = self.getRead(hour, minute)
+                if turnedOn not in self.memo:
+                    self.memo[turnedOn] = []
+                self.memo[turnedOn].append(timeRead)
+
+    def getTurnedOn(self, hour, minute):
+        return bin(hour).count('1') + bin(minute).count('1')
+
+    def getRead(self, hour, minute):
+        return f"{hour}:{minute:02d}"
+
+    def readBinaryWatch(self, turnedOn: int) -> list[str]:
+        return self.memo.get(turnedOn, [])
+
+
+if __name__ == "__main__":
+    num = 1
+    print(Solution().readBinaryWatch(num))
