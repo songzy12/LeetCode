@@ -1,25 +1,32 @@
+# https://leetcode.com/problems/generate-parentheses/description/
+
+
 class Solution:
-    # @param an integer
-    # @return a list of string
     def generateParenthesis(self, n):
-        l=[]
-        nleft=0
-        nright=0
-        self.auxGenerateParenthesis(l, nleft, nright, n, '')
-        return l
-    def auxGenerateParenthesis(self, l, nleft, nright, n, s):
-        if nleft==n:
-            while nright<n:
-                s+=')'
-                nright+=1
-            l.append(s)
+        ans = []
+        nleft = 0
+        nright = 0
+        cur_s = ''
+        self.dfs(nleft, nright, cur_s, n, ans)
+        return ans
+
+    def dfs(self, nleft, nright, cur_s, n, ans):
+        if nleft == n:
+            while nright < n:
+                cur_s += ')'
+                nright += 1
+            ans.append(cur_s)
+            return
+
         # nleft < n and nleft == nright:
-        else:
-            if nleft == nright:
-                self.auxGenerateParenthesis(l, nleft+1, nright, n, s+'(')
+        if nleft == nright:
+            self.dfs(nleft + 1, nright, cur_s + '(', n, ans)
+            return
+
         # nleft < n and nleft > nright:
-            else:
-                self.auxGenerateParenthesis(l, nleft+1, nright, n, s+'(')
-                self.auxGenerateParenthesis(l, nleft, nright+1, n, s+')')
-            
-print(Solution().generateParenthesis(3))
+        self.dfs(nleft + 1, nright, cur_s + '(', n, ans)
+        self.dfs(nleft, nright + 1, cur_s + ')', n, ans)
+
+
+if __name__ == "__main__":
+    print(Solution().generateParenthesis(3))
