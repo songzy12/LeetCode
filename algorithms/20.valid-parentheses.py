@@ -1,15 +1,27 @@
+# https://leetcode.com/problems/valid-parentheses/description/
+
+
 class Solution:
-    # @param {string} s
-    # @return {boolean}
+
     def isValid(self, s):
-        l = []
-        for i in s:
-            if len(l) and (l[-1], i) in [('(',')'), ('[',']'), ('{','}')]:
-                l.pop()
-            elif i in [')', ']', '}']:
+        stack = []
+        for current in s:
+            if current in ['(', '[', '{']:
+                stack.append(current)
+                continue
+
+            if not stack:
                 return False
+
+            last = stack[-1]
+            if (last, current) in [('(', ')'), ('[', ']'), ('{', '}')]:
+                stack.pop()
+                continue
             else:
-                l.append(i)
-        return len(l) == 0
-                
-print(Solution().isValid('{[]}'))
+                return False
+
+        return len(stack) == 0
+
+
+if __name__ == "__main__":
+    print(Solution().isValid('{[]}'))
