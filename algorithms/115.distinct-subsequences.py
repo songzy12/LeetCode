@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/distinct-subsequences/description/
+
 class Solution:
     # @return an integer
     def numDistinct(self, S, T):

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/split-array-with-same-average/description/
+
 class Solution:
     def splitArraySameAverage(self, A):
         """

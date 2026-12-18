@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/first-bad-version/description/
+
 bad = [False, False, True]
 def isBadVersion(version):
     return bad[version]

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/additive-number/description/
+
 class Solution(object):
     def isAdditiveNumber(self, num):
         """

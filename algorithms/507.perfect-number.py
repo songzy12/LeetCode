@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/perfect-number/description/
+
 class Solution(object):
     def checkPerfectNumber(self, num):
         """

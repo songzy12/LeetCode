@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/patching-array/description/
+
 class Solution(object):
     def minPatches(self, nums, n):
         """

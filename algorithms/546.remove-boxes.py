@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/remove-boxes/description/
+
 class Solution(object):
     def removeBoxes(self, A):
         """

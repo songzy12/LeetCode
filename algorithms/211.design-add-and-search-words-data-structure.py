@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/design-add-and-search-words-data-structure/description/
+
 class WordDictionary:
     class Node:
         def __init__(self):

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/string-compression/description/
+
 class Solution(object):
     def compress(self, chars):
         """

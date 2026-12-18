@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/populating-next-right-pointers-in-each-node/description/
+
 # Definition for binary tree with next pointer.
 class TreeLinkNode:
     def __init__(self, x):

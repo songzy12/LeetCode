@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/count-numbers-with-unique-digits/description/
+
 class Solution(object):
     def countNumbersWithUniqueDigits(self, n):
         """

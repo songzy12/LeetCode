@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/arithmetic-slices-ii-subsequence/description/
+
 # The function should return the number of arithmetic subsequence slices in the array A.
 
 class Solution(object):

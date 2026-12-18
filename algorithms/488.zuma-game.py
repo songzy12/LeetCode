@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/zuma-game/description/
+
 class Solution(object):
     def findMinStep(self, board, hand):
         """

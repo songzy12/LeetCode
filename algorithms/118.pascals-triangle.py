@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/pascals-triangle/description/
+
 class Solution:
     # @return a list of lists of integers
     def generate(self, numRows):

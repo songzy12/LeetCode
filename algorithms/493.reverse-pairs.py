@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/reverse-pairs/description/
+
 # We call (i, j) an important reverse pair if i < j and nums[i] > 2*nums[j].
 
 # The length of the given array will not exceed 50,000.

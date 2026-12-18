@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/remove-element/description/
+
 class Solution:
     # @param    A       a list of integers
     # @param    elem    an integer, value need to be removed

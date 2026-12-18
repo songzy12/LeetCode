@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/word-pattern/description/
+
 class Solution(object):
     def wordPattern(self, pattern, str):
         """

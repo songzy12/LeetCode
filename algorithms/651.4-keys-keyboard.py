@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/4-keys-keyboard/description/
+
 class Solution(object):
     def maxA(self, N):
         """

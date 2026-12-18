@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/kth-smallest-number-in-multiplication-table/description/
+
 # binary search the answer
 
 

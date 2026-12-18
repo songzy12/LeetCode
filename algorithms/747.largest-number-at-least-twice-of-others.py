@@ -1,4 +1,5 @@
-# https://leetcode.com/contest/weekly-contest-64/problems/largest-number-at-least-twice-of-others/
+# https://leetcode.com/problems/largest-number-at-least-twice-of-others/description/
+
 class Solution:
     def dominantIndex(self, nums):
         """

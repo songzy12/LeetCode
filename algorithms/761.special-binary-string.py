@@ -1,4 +1,4 @@
-# https://leetcode.com/contest/weekly-contest-66/problems/special-binary-string/
+# https://leetcode.com/problems/special-binary-string/description/
 
 class Solution:
     def makeLargestSpecial(self, S):

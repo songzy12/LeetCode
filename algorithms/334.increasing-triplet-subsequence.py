@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/increasing-triplet-subsequence/description/
+
 class Solution(object):
     def increasingTriplet(self, nums):
         """

@@ -1,4 +1,4 @@
-# https://leetcode.com/contest/weekly-contest-76/problems/find-eventual-safe-states/
+# https://leetcode.com/problems/find-eventual-safe-states/description/
 
 from heapq import heappush, heappop
 class Solution:

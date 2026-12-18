@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/is-subsequence/description/
+
 # Given a string s and a string t, check if s is subsequence of t.
 
 class Solution(object):

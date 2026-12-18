@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/shopping-offers/description/
+
 # dp as 0-1 knapsack
 
 class Solution(object):

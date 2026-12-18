@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/contains-duplicate/description/
+
 class Solution:
     # @param {integer[]} nums
     # @return {boolean}

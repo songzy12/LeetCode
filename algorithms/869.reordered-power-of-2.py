@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/reordered-power-of-2/description/
+
 class Solution(object):
 
     def reorderedPowerOf2(self, N):

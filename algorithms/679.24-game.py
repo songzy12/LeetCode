@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/24-game/description/
+
 class Solution(object):
     def judgePoint24(self, nums):
         """

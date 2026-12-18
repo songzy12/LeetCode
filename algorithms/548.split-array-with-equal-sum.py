@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/split-array-with-equal-sum/description/
+
 
 class Solution(object):
     def splitArray(self, nums):

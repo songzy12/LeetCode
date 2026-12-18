@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/guess-number-higher-or-lower/description/
+
 # I pick a number from 1 to n. You have to guess which number I picked.
 # Every time you guess wrong, I'll tell you whether the number is higher or lower.
 

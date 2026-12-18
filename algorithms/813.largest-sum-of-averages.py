@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/largest-sum-of-averages/description/
+
 class Solution:
     def largestSumOfAverages(self, A, K):
         """

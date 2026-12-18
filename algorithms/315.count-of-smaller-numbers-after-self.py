@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/count-of-smaller-numbers-after-self/description/
+
 class Solution(object):
     def countSmaller(self, nums):
         """

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/ransom-note/description/
+
 # -*- coding: utf-8 -*-
 # Given  an  arbitrary  ransom  note  string  and  another  string  containing  letters from  all  the  magazines, 
 # write  a  function  that  will  return  true  if  the  ransom  note  can  be  constructed  from  the  magazines

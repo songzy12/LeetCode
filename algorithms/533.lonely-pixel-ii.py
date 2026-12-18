@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/lonely-pixel-ii/description/
+
 class Solution(object):
     def findBlackPixel(self, picture, N):
         """

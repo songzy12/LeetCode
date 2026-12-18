@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/k-th-smallest-in-lexicographical-order/description/
+
 class Solution(object):
     def findKthNumber(self, n, k):
         """

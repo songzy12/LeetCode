@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/is-graph-bipartite/description/
+
 class Solution:
     def isBipartite(self, graph):
         """

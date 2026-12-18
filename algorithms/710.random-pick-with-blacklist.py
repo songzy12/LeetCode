@@ -1,4 +1,5 @@
-# https://leetcode.com/problemset/algorithms/?difficulty=Hard&status=Todo
+# https://leetcode.com/problems/random-pick-with-blacklist/description/
+
 # https://leetcode.com/problems/random-pick-with-blacklist/description/
 import random
 

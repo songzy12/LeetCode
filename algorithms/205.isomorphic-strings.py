@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/isomorphic-strings/description/
+
 class Solution:
     # @param {string} s
     # @param {string} t

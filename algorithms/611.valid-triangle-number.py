@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/valid-triangle-number/description/
+
 class Solution(object):
     def triangleNumber(self, nums):
         """

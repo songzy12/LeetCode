@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/rotate-function/description/
+
 # F(k) = 0 * Bk[0] + 1 * Bk[1] + ... + (n-1) * Bk[n-1].
 # Calculate the maximum value of F(0), F(1), ..., F(n-1). 
 

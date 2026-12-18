@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/k-empty-slots/description/
+
 class Solution(object):
     def kEmptySlots(self, flowers, k):
         """

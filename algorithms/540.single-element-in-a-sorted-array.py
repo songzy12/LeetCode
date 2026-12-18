@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/single-element-in-a-sorted-array/description/
+
 class Solution(object):
     def singleNonDuplicate(self, nums):
         """

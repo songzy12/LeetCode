@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/triangle/description/
+
 class Solution(object):
     def minimumTotal(self, triangle):
         """

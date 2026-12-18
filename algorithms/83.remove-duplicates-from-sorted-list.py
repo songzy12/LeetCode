@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/remove-duplicates-from-sorted-list/description/
+
 from List import *
 
 class Solution:

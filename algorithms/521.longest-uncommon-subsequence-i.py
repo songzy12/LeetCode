@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/longest-uncommon-subsequence-i/description/
+
 class Solution(object):
     def findLUSlength(self, a, b):
         """

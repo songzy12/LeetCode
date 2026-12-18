@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/super-ugly-number/description/
+
 import time
 class Solution(object):
     def nthSuperUglyNumber(self, n, primes):

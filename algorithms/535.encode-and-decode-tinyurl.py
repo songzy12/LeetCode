@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/encode-and-decode-tinyurl/description/
+
 class Codec:
 
     alphabet = string.ascii_letters + '0123456789'

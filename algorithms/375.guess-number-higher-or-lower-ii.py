@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/guess-number-higher-or-lower-ii/description/
+
 # when you guess a particular number x, and you guess wrong, you pay $x.
 # You win the game when you guess the number I picked.
 # Given a particular n >= 1, find out how much money you need to have to guarantee a win.

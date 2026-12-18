@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/stickers-to-spell-word/description/
+
 import code
 class Solution(object):
     def minStickers(self, stickers, target):

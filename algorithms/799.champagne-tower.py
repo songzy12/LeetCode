@@ -1,4 +1,5 @@
-# https://leetcode.com/contest/weekly-contest-75/problems/champagne-tower/
+# https://leetcode.com/problems/champagne-tower/description/
+
 class Solution:
     def champagneTower(self, poured, query_row, query_glass):
         """

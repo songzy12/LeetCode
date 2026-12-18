@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/stone-game/description/
+
 class Solution:
 
     def stoneGame(self, piles):

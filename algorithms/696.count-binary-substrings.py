@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/count-binary-substrings/description/
+
 class Solution(object):
     def countBinarySubstrings(self, s):
         """

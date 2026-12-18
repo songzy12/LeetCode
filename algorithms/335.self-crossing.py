@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/self-crossing/description/
+
 class Solution(object):
     def isSelfCrossing(self, x):
         """

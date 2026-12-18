@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/magical-string/description/
+
 class Solution(object):
     def magicalString(self, n):
         """

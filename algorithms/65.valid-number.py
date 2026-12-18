@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/valid-number/description/
+
 class Solution:
     # @param s, a string
     # @return a boolean

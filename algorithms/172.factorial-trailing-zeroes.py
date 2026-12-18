@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/factorial-trailing-zeroes/description/
+
 class Solution:
     # @return an integer
     def trailingZeroes(self, n):

@@ -1,4 +1,5 @@
-# https://leetcode.com/problems/cut-off-trees-for-golf-event/
+# https://leetcode.com/problems/cut-off-trees-for-golf-event/description/
+
 class Solution(object):
     def cutOffTree(self, forest):
         """

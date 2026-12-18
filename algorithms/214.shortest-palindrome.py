@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/shortest-palindrome/description/
+
 class Solution:
 ##    # Rabin-Karp algorithm: hash function
 ##    # KMP algorithm

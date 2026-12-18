@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/self-dividing-numbers/description/
+
 class Solution(object):
     def selfDividingNumbers(self, left, right):
         """

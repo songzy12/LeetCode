@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/longest-common-prefix/description/
+
 class Solution:
     # @param {string[]} strs
     # @return {string}

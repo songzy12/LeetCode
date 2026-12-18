@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/verify-preorder-serialization-of-a-binary-tree/description/
+
 class Solution(object):
     def __init__(self):
         self.preorder = []

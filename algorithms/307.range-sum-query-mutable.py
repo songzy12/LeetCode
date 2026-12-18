@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/range-sum-query-mutable/description/
+
 class NumArray(object):
     def __init__(self, nums):
         self.nums = nums

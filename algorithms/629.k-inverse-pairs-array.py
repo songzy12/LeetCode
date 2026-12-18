@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/k-inverse-pairs-array/description/
+
 class Solution(object):
     def kInversePairs(self, n, k):
         """

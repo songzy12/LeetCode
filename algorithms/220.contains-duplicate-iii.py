@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/contains-duplicate-iii/description/
+
 class Solution(object):
     def containsNearbyAlmostDuplicate(self, nums, k, t):
         """

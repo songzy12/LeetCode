@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/elimination-game/description/
+
 # There is a list of sorted integers from 1 to n.
 # Starting from left to right,
 # remove the first number and every other number afterward

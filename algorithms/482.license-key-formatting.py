@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/license-key-formatting/description/
+
 class Solution(object):
     def licenseKeyFormatting(self, S, K):
         """

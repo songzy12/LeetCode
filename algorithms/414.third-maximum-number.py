@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/third-maximum-number/description/
+
 class Solution(object):
     def thirdMax(self, nums):
         """

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/perfect-squares/description/
+
 class Solution(object):
     def numSquares(self, n):
         squares = [i*i for i in range(int(n**0.5 + 1))]

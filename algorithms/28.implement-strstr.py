@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/implement-strstr/description/
+
 class Solution:
     # @param haystack, a string
     # @param needle, a string

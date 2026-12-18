@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/lonely-pixel-i/description/
+
 class Solution(object):
     def findLonelyPixel(self, picture):
         """

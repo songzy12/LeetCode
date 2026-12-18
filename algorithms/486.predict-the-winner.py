@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/predict-the-winner/description/
+
 class Solution(object):
     def __init__(self):
         self.dp = {} # dp[(i,j)]: in nums[i:j] the gain of first player over second player

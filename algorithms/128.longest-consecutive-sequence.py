@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/longest-consecutive-sequence/description/
+
 class Solution:
     # @param {integer[]} nums
     # @return {integer}

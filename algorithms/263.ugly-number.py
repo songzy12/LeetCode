@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/ugly-number/description/
+
 class Solution(object):
     def isUgly(self, num):
         """

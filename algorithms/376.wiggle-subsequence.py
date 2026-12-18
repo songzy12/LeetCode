@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/wiggle-subsequence/description/
+
 # A sequence of numbers is called a wiggle sequence if the differences between successive numbers strictly alternate between positive and negative.
 # Given a sequence of integers, return the length of the longest subsequence that is a wiggle sequence.
 # A subsequence is obtained by deleting some number of elements (eventually, also zero) from the original sequence, leaving the remaining elements in their original order.

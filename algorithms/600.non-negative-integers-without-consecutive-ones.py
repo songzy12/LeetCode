@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/non-negative-integers-without-consecutive-ones/description/
+
 class Solution(object):
     
     def findIntegers(self, num):

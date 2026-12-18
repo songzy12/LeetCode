@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/maximum-product-of-word-lengths/description/
+
 class Solution(object):
     def maxProduct(self, words):
         """

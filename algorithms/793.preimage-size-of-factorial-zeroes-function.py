@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/preimage-size-of-factorial-zeroes-function/description/
+
 class Solution:
     def preimageSizeFZF(self, K):
         """

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/smallest-rotation-with-highest-score/description/
+
 class Solution:
     def bestRotation(self, A):
         """

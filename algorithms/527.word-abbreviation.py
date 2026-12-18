@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/word-abbreviation/description/
+
 class Solution(object):
     def wordsAbbreviation(self, dict):
         """

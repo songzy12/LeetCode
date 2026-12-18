@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/can-i-win/description/
+
 # Given an integer maxChoosableInteger and another integer desiredTotal, 
 # determine if the first player to move can force a win, 
 # assuming both players play optimally. 

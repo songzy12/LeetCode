@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/optimal-division/description/
+
 class Solution(object):
     def optimalDivision(self, nums):
         """

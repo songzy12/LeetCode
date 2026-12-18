@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/subarray-product-less-than-k/description/
+
 class Solution(object):
     def numSubarrayProductLessThanK(self, nums, k):
         """

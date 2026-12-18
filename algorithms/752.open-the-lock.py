@@ -1,4 +1,5 @@
-# https://leetcode.com/contest/weekly-contest-64/problems/open-the-lock/
+# https://leetcode.com/problems/open-the-lock/description/
+
 class Solution:
     def openLock(self, deadends, target):
         """

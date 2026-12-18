@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/image-smoother/description/
+
 class Solution(object):
     def imageSmoother(self, M):
         """

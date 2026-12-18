@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/decoded-string-at-index/description/
+
 class Solution:
 
     def decodeAtIndex(self, S, K):

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/arithmetic-slices/description/
+
 class Solution(object):
     def numberOfArithmeticSlices(self, A):
         """

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/reachable-nodes-in-subdivided-graph/description/
+
 class Solution:
 
     def reachableNodes(self, edges, M, N):

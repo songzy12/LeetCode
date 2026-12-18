@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/minimum-depth-of-binary-tree/description/
+
 from Tree import *
 class Solution:
     # @param root, a tree node

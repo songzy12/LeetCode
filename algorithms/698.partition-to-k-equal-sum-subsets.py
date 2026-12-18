@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/partition-to-k-equal-sum-subsets/description/
+
 class Solution(object):
     def canPartitionKSubsets(self, nums, k):
         target, rem = divmod(sum(nums), k)

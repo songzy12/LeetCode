@@ -1,4 +1,5 @@
-# https://leetcode.com/problemset/algorithms/?difficulty=Hard&status=Todo
+# https://leetcode.com/problems/maximum-sum-of-3-non-overlapping-subarrays/description/
+
 # https://leetcode.com/problems/maximum-sum-of-3-non-overlapping-subarrays/description/
 
 

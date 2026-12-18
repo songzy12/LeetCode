@@ -1,4 +1,4 @@
-# https://leetcode.com/contest/weekly-contest-76/problems/minimum-swaps-to-make-sequences-increasing/
+# https://leetcode.com/problems/minimum-swaps-to-make-sequences-increasing/description/
 
 # dp(i, a, b): means from index i, and A[i:] larger than a, B[i:] larger than b
 

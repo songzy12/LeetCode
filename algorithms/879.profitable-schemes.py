@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/profitable-schemes/description/
+
 class Solution:
 
     def profitableSchemes(self, G, P, group, profit):

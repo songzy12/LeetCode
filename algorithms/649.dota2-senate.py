@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/dota2-senate/description/
+
 class Node(object):
     def __init__(self, c):
         self.c = c

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/minesweeper/description/
+
 class Solution(object):
 
     def updateBoard(self, board, click):

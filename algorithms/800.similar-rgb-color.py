@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/similar-rgb-color/description/
+
 class Solution:
     def similarRGB(self, color):
         """

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/number-of-subarrays-with-bounded-maximum/description/
+
 class Solution:
     def numSubarrayBoundedMax(self, A, L, R):
         """

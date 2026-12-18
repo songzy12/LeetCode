@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/1-bit-and-2-bit-characters/description/
+
 class Solution(object):
     def isOneBitCharacter(self, bits):
         """

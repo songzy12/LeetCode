@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/longest-continuous-increasing-subsequence/description/
+
 class Solution(object):
     def findLengthOfLCIS(self, nums):
         """

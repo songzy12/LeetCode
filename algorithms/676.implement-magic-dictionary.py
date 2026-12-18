@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/implement-magic-dictionary/description/
+
 # dictionary tree, then modify each char
 
 # no need to use dictionary tree, just a set will do

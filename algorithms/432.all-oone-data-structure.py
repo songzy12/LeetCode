@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/all-oone-data-structure/description/
+
 class Node(object):
     """
     double linked list node

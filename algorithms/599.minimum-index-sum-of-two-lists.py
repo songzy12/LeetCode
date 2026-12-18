@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/minimum-index-sum-of-two-lists/description/
+
 class Solution(object):
     def findRestaurant(self, list1, list2):
         """

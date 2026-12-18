@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/random-pick-index/description/
+
 # Given an array of integers with possible duplicates,
 # randomly output the index of a given target number.
 

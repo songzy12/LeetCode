@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/binary-gap/description/
+
 class Solution(object):
     def binaryGap(self, N):
         """

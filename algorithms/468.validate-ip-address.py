@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/validate-ip-address/description/
+
 class Solution(object):
     def check(self, IP):
         if '.' in IP:

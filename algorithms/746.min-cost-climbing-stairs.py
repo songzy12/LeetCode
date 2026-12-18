@@ -1,4 +1,4 @@
-# https://leetcode.com/contest/weekly-contest-63/problems/min-cost-climbing-stairs/
+# https://leetcode.com/problems/min-cost-climbing-stairs/description/
 
 class Solution:
     def minCostClimbingStairs(self, cost):

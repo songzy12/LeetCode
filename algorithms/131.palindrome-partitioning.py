@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/palindrome-partitioning/description/
+
 class Solution:
     # @param s, a string
     # @return a list of lists of string

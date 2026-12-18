@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/candy/description/
+
 class Solution:
     # @param {integer[]} ratings
     # @return {integer}

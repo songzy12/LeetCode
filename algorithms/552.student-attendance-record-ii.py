@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/student-attendance-record-ii/description/
+
 class Solution(object):
     def checkRecord(self, n):
         if n == 1:

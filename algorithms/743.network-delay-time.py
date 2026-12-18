@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/network-delay-time/description/
+
 class Solution:
     def networkDelayTime(self, times, N, K):
         """

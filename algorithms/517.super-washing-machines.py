@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/super-washing-machines/description/
+
 class Solution(object):
     def findMinMoves(self, machines):
         """

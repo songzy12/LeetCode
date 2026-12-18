@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/number-of-lines-to-write-string/description/
+
 class Solution:
     def numberOfLines(self, widths, S):
         """

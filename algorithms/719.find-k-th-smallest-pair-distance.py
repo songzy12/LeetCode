@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/find-k-th-smallest-pair-distance/description/
+
 from bisect import bisect
 class Solution(object):
     def smallestDistancePair(self, nums, k):

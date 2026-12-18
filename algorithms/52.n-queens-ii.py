@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/n-queens-ii/description/
+
 class Solution(object):
     def __init__(self):
         self.ans = 0

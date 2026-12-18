@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/detect-capital/description/
+
 class Solution(object):
     def detectCapitalUse(self, word):
         """

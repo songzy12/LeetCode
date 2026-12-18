@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/scramble-string/description/
+
 class Solution:
     # @param {string} s1
     # @param {string} s2

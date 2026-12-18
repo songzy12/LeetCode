@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/sentence-similarity/description/
+
 class Solution:
     def areSentencesSimilar(self, words1, words2, pairs):
         """

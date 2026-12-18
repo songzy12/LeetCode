@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/strong-password-checker/description/
+
 # A password is considered strong if below conditions are all met:
 
     # It has at least 6 characters and at most 20 characters.

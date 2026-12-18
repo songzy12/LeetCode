@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/nth-magical-number/description/
+
 class Solution:
 
     def nthMagicalNumber(self, N, A, B):

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/strange-printer/description/
+
 class Solution(object):
     def strangePrinter(self, s):
         """

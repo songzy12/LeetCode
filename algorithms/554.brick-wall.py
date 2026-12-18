@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/brick-wall/description/
+
 class Solution(object):
     def leastBricks(self, wall):
         """

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/count-the-repetitions/description/
+
 # You are given two non-empty strings s1 and s2 (each at most 100 characters long) and 
 # two integers 0 <= n1 <= 106 and 1 <= n2 <= 106. 
 # Now consider the strings S1 and S2, where S1=[s1,n1] and S2=[s2,n2].

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/description/
+
 # Design a data structure that supports all following operations in average O(1) time.
 # Note: Duplicate elements are allowed.
 

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/redundant-connection/description/
+
 class Solution(object):
     def findRedundantConnection(self, edges):
         """

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/gray-code/description/
+
 class Solution(object):
     def grayCode(self, n):
         """

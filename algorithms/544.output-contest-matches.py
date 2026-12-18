@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/output-contest-matches/description/
+
 class Solution(object):
     def helper(self, l):
         if len(l) == 1:

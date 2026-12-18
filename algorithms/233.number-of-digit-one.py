@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/number-of-digit-one/description/
+
 class Solution:
     # @param {integer} n
     # @return {integer}

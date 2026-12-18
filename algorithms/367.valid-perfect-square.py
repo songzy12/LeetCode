@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/valid-perfect-square/description/
+
 class Solution(object):
     def isPerfectSquare(self, num):
         """

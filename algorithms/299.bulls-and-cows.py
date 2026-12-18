@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/bulls-and-cows/description/
+
 class Solution(object):
     def getHint(self, secret, guess):
         """

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/base-7/description/
+
 class Solution(object):
     def convertTo7(self, num):
         """

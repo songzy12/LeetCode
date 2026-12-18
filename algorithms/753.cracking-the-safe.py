@@ -1,4 +1,4 @@
-# https://leetcode.com/contest/weekly-contest-64/problems/cracking-the-safe/
+# https://leetcode.com/problems/cracking-the-safe/description/
 
 class Solution:
     def crackSafe(self, n, k):

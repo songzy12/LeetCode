@@ -1,4 +1,4 @@
-# https://leetcode.com/contest/weekly-contest-74/problems/number-of-matching-subsequences/
+# https://leetcode.com/problems/number-of-matching-subsequences/description/
 
 class Solution:
     def numMatchingSubseq(self, S, words):

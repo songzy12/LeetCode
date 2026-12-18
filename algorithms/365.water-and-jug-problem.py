@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/water-and-jug-problem/description/
+
 class Solution(object):
     def canMeasureWater(self, x, y, z):
         """

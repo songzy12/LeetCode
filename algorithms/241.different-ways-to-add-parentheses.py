@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/different-ways-to-add-parentheses/description/
+
 # -*- coding: cp936 -*-
 class Solution:
     # @param {string} input

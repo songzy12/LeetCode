@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/power-of-two/description/
+
 class Solution:
     # @param {integer} n
     # @return {boolean}

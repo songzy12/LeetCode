@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/smallest-good-base/description/
+
 class Solution(object):
     def smallestGoodBase(self, n):
         """

@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/reaching-points/description/
+
 class Solution:
 
     def reachingPoints(self, sx, sy, tx, ty):

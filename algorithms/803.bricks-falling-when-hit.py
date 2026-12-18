@@ -1,5 +1,4 @@
-# https://leetcode.com/contest/weekly-contest-76/problems/bricks-falling-when-hit/
-
+# https://leetcode.com/problems/bricks-falling-when-hit/description/
 
 class Solution:
 

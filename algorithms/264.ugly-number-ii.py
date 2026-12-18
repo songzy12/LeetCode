@@ -1,3 +1,5 @@
+# https://leetcode.com/problems/ugly-number-ii/description/
+
 class Solution(object):
     def nthUglyNumber(self, n):
         """
