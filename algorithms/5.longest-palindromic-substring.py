@@ -10,17 +10,36 @@ class Solution:
             # Note: it is impossible to increase the length by 3, since if that
             # that were possible, we would have already increased the length by
             # 1 in previous iterations (removing the head and tail).
-            if self.isPalindrome(s[i - length:i + 1]):
-                start_index = i - length
-                length = length + 1
-            elif i - length - 1 >= 0 and self.isPalindrome(
-                    s[i - length - 1:i + 1]):
-                start_index = i - length - 1
-                length = length + 2
+
+            max_span_odd = self.get_max_span_odd(s, i)
+            if max_span_odd * 2-1 > length:
+                start_index = i - max_span_odd + 1
+                length = max_span_odd * 2 - 1
+
+            max_span_even = self.get_max_span_even(s, i)
+            if max_span_even * 2 > length:
+                start_index = i - max_span_even + 1
+                length = max_span_even * 2
+
         return s[start_index:start_index + length]
 
-    def isPalindrome(self, s):
-        return s == s[::-1]
+    def get_max_span_odd(self, s, i):
+        """Centering at index i, the max span of odd-length palindrome.
+        Then, the number of palindromic substrings with this center is equal to c.
+        """
+        c = 0
+        while i + c < len(s) and i - c >= 0 and s[i+c] == s[i-c]:
+            c += 1
+        return c
+
+    def get_max_span_even(self, s, i):
+        """Centering between index i and i+1, the max span of even-length palindrome.
+        Then, the number of palindromic substrings with this center is equal to c.
+        """
+        c = 0
+        while i+1+c < len(s) and i-c >= 0 and s[i+1+c] == s[i-c]:
+            c += 1
+        return c
 
 
 if __name__ == "__main__":
