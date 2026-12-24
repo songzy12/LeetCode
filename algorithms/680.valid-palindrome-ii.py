@@ -2,28 +2,16 @@
 
 class Solution(object):
     def validPalindrome(self, s):
-        """
-        :type s: str
-        :rtype: bool
-        """
-        def check(s):
-            i = 0
-            j = len(s) - 1
-            while i < j:
-                if s[i] != s[j]:
-                    return False
-                i += 1
-                j -= 1
+        check, i, j = self.isPalindrome(s, 0, len(s) - 1)
+        if check:
             return True
+        return self.isPalindrome(s, i, j-1)[0] or self.isPalindrome(s, i+1, j)[0]
 
-        i = 0
-        j = len(s) - 1
+    def isPalindrome(self, s, i, j):
+        """Returns whether the substring s[i:j+1] is a palindrome."""
         while i < j:
-            if s[i] == s[j]:
-                i += 1
-                j -= 1
-            else:
-                return check(s[i:j]) or check(s[i+1:j+1])
-        return True
-
-# Time complexity matters
+            if s[i] != s[j]:
+                return False, i, j
+            i += 1
+            j -= 1
+        return True, i, j
